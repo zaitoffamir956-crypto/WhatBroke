@@ -1,0 +1,17 @@
+# Allow only reviewed public files. Local history and build products stay outside Git.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/Start.cmd
+!/whatbroke/
+!/whatbroke/__init__.py
+!/whatbroke/__main__.py
+!/whatbroke/core.py
+!/whatbroke/collectors.py
+!/whatbroke/ui.py
+!/tests/
+!/tests/test_core.py
+!/tests/test_ui.py
+!/docs/
+!/docs/preview.png
